@@ -1,0 +1,48 @@
+body {
+  margin: 0;
+  font-family: Arial;
+}
+
+#navbar {
+  position: fixed;
+  width: 100%;
+  top: 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  background: transparent;
+  transition: 0.3s;
+}
+
+#navbar ul {
+  display: flex;
+  list-style: none;
+}
+
+#navbar ul li {
+  margin: 0 15px;
+}
+
+#navbar ul li a {
+  text-decoration: none;
+  color: white;
+}
+
+#navbar ul li a:hover {
+  color: yellow;
+}
+
+.scrolled {
+  background: black;
+}
+
+.hero {
+  height: 100vh;
+  background: linear-gradient(purple, blue);
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
